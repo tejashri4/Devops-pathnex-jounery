@@ -1,4 +1,6 @@
-   
+
+https://images.openai.com/static-rsc-4/RwP4tMkXj2w8qyRlvsXMLtwSw3Q1HHwrJ_chIVMlCl2g6_1b4eFeWXZty5pAjx1TzKtCfHhhU_GQSfvQiiso6oUeJSsvFG6-cp8KuZ0C8ByhcoXMuYOHT0qzzuCC24vEyob4mdDDu8lmF-rtlN6QieRXLSlnL1LBWkHJUSRoaIlqDfbs83ZaVYgl6U4Xa8qA?purpose=fullsize
+
 # 🚀 My DevOps Journey with PathNex (2026)
 
 Welcome to my **DevOps Learning Journey!**
