@@ -2,7 +2,7 @@
 
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/0b4d1141-adb6-4c7d-9cc4-2abff9fb0ec2" />
-
+````
 # 🚀 My DevOps Journey with PathNex (2026)
 
 Welcome to my **DevOps Learning Journey!**
