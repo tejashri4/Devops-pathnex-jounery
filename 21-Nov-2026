@@ -4,4 +4,7 @@ Token optimazition -----> reducing the Number of token an AI Model.
 context prunning ------>  removing irrelevant data.
 prunning -----> removing , cutting
 token ----> It is a small unit of text ... used (tittoken) lib or AI model ..
+                                           Ex : Token = I Love Tejuu . . . 
+                                                        1   2    3   4 5 6 
+1000 token = 750 words 
 
