@@ -6,5 +6,7 @@ prunning -----> removing , cutting
 token ----> It is a small unit of text ... used (tittoken) lib or AI model ..
                                            Ex : Token = I Love Tejuu . . . 
                                                         1   2    3   4 5 6 
-1000 token = 750 words 
+                                          1000 token = 750 words 
+
+AI Model --------> Azure OpenAI | AWS Bedrock | GCP vertex AI
 
