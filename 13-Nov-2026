@@ -1,0 +1,6 @@
+AWS EC2 
+Pricing models ----> use to run virtual server
+   On-Demand ----> pay as you go 
+   Reserved -----> reserved for 1 to 3 years
+   Spot  --------> use ( unused + low cost + we can interrupt them when testing purpose)
+   
