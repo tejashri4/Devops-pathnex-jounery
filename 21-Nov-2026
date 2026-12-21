@@ -10,3 +10,8 @@ token ----> It is a small unit of text ... used (tittoken) lib or AI model ..
 
 AI Model --------> Azure OpenAI | AWS Bedrock | GCP vertex AI
 
+AWS Defender ---> protect something from dangerous
+Vernality management --------> Inspector AWS
+AWS connetor --->use to connect AWS
+anomaly ---->  is an unusual change in system behaviour, performance, traffic, or resource usage.
+Security Group ----> Instance level firewall
